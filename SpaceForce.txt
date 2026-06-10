@@ -1,0 +1,15 @@
+#ifndef DAVIDARCHER_LASERCLASS_H
+#define DAVIDARCHER_LASERCLASS_H
+
+Echelon-9
+183 Captain Nova Vestinger
+280 Commander Starlance Lassez
+107 Lt Orbit Gazer
+190 Sergeant Asteroid Feller
+126 Specialist Photon Fastbinder
+283 Major Ion Hilton
+153 Corporal Quasar French
+101 Admiral Solaris Scheel
+123 Technician Comet Karadezin
+285 Chief Lightning Starborn
+777 SpaceCadet David MartinArch
